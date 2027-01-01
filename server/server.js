@@ -1757,7 +1757,9 @@ function broadcastToChannel(channelId, data) {
 }
 
 process.on("SIGTERM", () => {
-    clearInterval(interval);
+    if (typeof interval !== "undefined") {
+      clearInterval(interval);
+    }
     wss.clients.forEach(ws => {
         ws.close(1001, "Going Away");
     });
