@@ -1,7 +1,5 @@
-> [!CAUTION]
-> **SERVICE SUNSET NOTICE:** Roblox Chat Launcher will officially sunset its hosted services after **December 31st, 2026**. The source code remains available under the GPL-3.0 license for self-hosting.
->
-> Visit our [official website](https://RobloxChatLauncher.onrender.com/) for more information.
+> [!NOTE]
+> Roblox Chat Launcher has officially sunset its hosted services on December 31st, 2026, but you can still **[self-host](./SELF_HOSTING.md)** under the terms of the GPL-3.0 [license](LICENSE).
 
 > [!CAUTION]
 > The only official place to download Roblox Chat Launcher is [this GitHub repository](https://github.com/RobloxChatLauncher/RobloxChatLauncher). Any other websites offering downloads or claiming to be us are not owned by us.
